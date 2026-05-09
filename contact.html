@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+
+  <!-- BATMAN LOGO -->
+  <img src="batman.png" class="logo">
+
+  <h1> Unmasked: Mental Health Awareness Website</h1>
+
+  <p>Your personal mental wellness dashboard</p>
+
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="mood.html">Mood Cave</a>
+  <a href="profile.html">Profile</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="container">
+  <h2>📬 Contact Us</h2>
+
+  <form onsubmit="return validateForm()">
+
+    <input id="name" placeholder="Name">
+
+    <input id="email" placeholder="Email">
+
+    <textarea id="message" placeholder="Message"></textarea>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <p id="formMsg"></p>
+</section>
+
+<script>
+function validateForm(){
+
+  if(!name.value || !email.value || !message.value){
+    formMsg.innerText="All fields are required!";
+    return false;
+  }
+
+  formMsg.innerText="Message submitted successfully!";
+  return false;
+}
+</script>
+
+</body>
+</html>

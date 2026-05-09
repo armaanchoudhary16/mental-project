@@ -1,0 +1,187 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+  background:
+  linear-gradient(rgba(0,0,0,0.95),
+  rgba(0,0,0,0.95)),
+
+  url('https://upload.wikimedia.org/wikipedia/commons/0/0d/Batman_symbol.svg');
+
+  background-size:90px;
+  background-repeat:repeat;
+  background-attachment:fixed;
+
+  color:#f5f5f5;
+}
+
+header{
+  text-align:center;
+  padding:30px;
+  background:#000;
+  border-bottom:3px solid #f5c542;
+}
+
+.logo{
+  width:180px;
+
+  filter:
+  drop-shadow(0 0 20px #00bfff)
+  drop-shadow(0 0 30px #00bfff);
+}
+
+header h1{
+  color:#f5c542;
+  font-size:2.2rem;
+}
+
+header p{
+  margin-top:10px;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  background:#111;
+  padding:15px;
+}
+
+nav a{
+  color:#f5c542;
+  text-decoration:none;
+  padding:10px 15px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  background:#f5c542;
+  color:black;
+}
+
+.container{
+  max-width:900px;
+  margin:25px auto;
+  padding:25px;
+
+  background:#1b1b1be8;
+
+  border-radius:15px;
+
+  border:1px solid #f5c542;
+}
+
+h2{
+  color:#f5c542;
+  margin-bottom:15px;
+}
+
+p, li{
+  line-height:1.8;
+}
+
+iframe{
+  border-radius:12px;
+}
+
+.center{
+  text-align:center;
+}
+
+/* GLASS */
+.glass{
+  backdrop-filter:blur(10px);
+}
+
+/* QUOTE */
+.quote{
+  text-align:center;
+  color:#00bfff;
+  margin-bottom:20px;
+  font-style:italic;
+}
+
+/* GRID */
+.mood-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+/* CARDS */
+.mood-card{
+  padding:25px;
+  border-radius:20px;
+  transition:0.4s;
+  cursor:pointer;
+  text-align:center;
+}
+
+.mood-card:hover{
+  transform:translateY(-10px);
+}
+
+.happy{
+  background:#f5c542;
+  color:black;
+}
+
+.calm{
+  background:#00bfff;
+  color:black;
+}
+
+.stress{
+  background:#ff8800;
+}
+
+.sad{
+  background:#444;
+}
+
+/* BUTTON */
+button{
+  background:#f5c542;
+  color:black;
+  border:none;
+  padding:10px 15px;
+  margin:10px;
+  border-radius:25px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+button:hover{
+  background:#ffd95e;
+  transform:scale(1.05);
+}
+
+.result-box,
+.history-box{
+  margin-top:25px;
+  padding:20px;
+  border-radius:15px;
+  background:#141414;
+}
+
+#resources a{
+  color:#00bfff;
+}
+
+@media(max-width:600px){
+
+  nav{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .logo{
+    width:120px;
+  }
+}

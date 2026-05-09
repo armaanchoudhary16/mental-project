@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Batman Mood Cave</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+  <img src="batman.png" class="logo">
+
+  <h1> Batman Mood Cave</h1>
+
+  <p>Even Batman checks his mental health.</p>
+
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="mood.html">Mood Cave</a>
+  <a href="profile.html">Profile</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="container glass">
+
+  <h2> Track Your Emotions</h2>
+
+  <p class="quote">
+    “It's what you do that defines you.”
+  </p>
+
+  <div class="mood-grid">
+
+    <div class="mood-card happy"
+    onclick="addMood(2,'Heroic 😊')">
+
+      <h3>😊 Heroic</h3>
+
+      <p>Feeling strong and confident today.</p>
+
+    </div>
+
+    <div class="mood-card calm"
+    onclick="addMood(1,'Focused 😌')">
+
+      <h3>😌 Focused</h3>
+
+      <p>Calm like Batman in the Batcave.</p>
+
+    </div>
+
+    <div class="mood-card stress"
+    onclick="addMood(-1,'Overwhelmed 😣')">
+
+      <h3>😣 Overwhelmed</h3>
+
+      <p>Too much pressure from Gotham today.</p>
+
+    </div>
+
+    <div class="mood-card sad"
+    onclick="addMood(-2,'Broken 😢')">
+
+      <h3>😢 Broken</h3>
+
+      <p>Even heroes need support sometimes.</p>
+
+    </div>
+
+  </div>
+
+  <div class="center">
+
+    <button onclick="calculateMood()">
+      🔍 Analyze Mood
+    </button>
+
+    <button onclick="clearData()">
+      🗑 Reset Cave
+    </button>
+
+  </div>
+
+  <div class="result-box">
+
+    <h2 id="score"></h2>
+
+    <p id="result"></p>
+
+    <div id="resources"></div>
+
+  </div>
+
+  <div class="history-box">
+
+    <h3> Batcave History</h3>
+
+    <ul id="history"></ul>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
